@@ -60,7 +60,7 @@
                     pkgs.wireguard-tools
                     pkgs.amneziawg-tools
                   ]
-                  ++ nixpkgs.lib.optionals pkgs.stdenv.isLinux [
+                  ++ nixpkgs.lib.optionals pkgs.stdenv.hostPlatform.isLinux [
                     pkgs.iproute2
                     pkgs.iputils
                   ]
